@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Resume Analyzer</h1>
+        <form id="resumeForm">
+            <input type="text" id="name" placeholder="Enter Name" required>
+            <input type="email" id="email" placeholder="Enter Email" required>
+            <input type="file" id="resumeFile" accept=".pdf">
+            <textarea id="resumeText" rows="10"></textarea>
+            <button type="submit">Analyze Resume</button>
+        </form>
+        <div id="result">
+            <h2>Analysis Result</h2>
+            <p><strong>Skills Found:</strong>
+                <span id="skills"></span>
+            </p>
+            <p><strong>Score:</strong>
+                <span id="score"></span>
+            </p>
+            <p><strong>Suggested Skills:</strong>
+                <span id="suggestions"></span>
+            </p>
+        </div>
+    </div>
+    <script
+    src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
